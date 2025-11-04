@@ -1,0 +1,2 @@
+scenario,n_nodes,n_tasks,topology_type,elapsed_time,greedy_cost,greedy_imbalance,greedy_feasible,greedy_time,random_cost,random_imbalance,random_feasible,random_time,simulated_annealing_cost,simulated_annealing_imbalance,simulated_annealing_feasible,simulated_annealing_time
+Small Geometric,5,10,geometric,4.910433053970337,0.08502318819684734,0.0070415705497885415,True,,1.5555082660515187,0.7152141484044598,True,,0.19932682141484045,0.037948144944252214,True,

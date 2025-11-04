@@ -1,0 +1,29 @@
+# Core Quantum Computing
+qiskit
+qiskit-optimization
+qiskit-algorithms
+dwave-ocean-sdk
+pyqubo
+
+# Classical Optimization
+ortools
+
+# Scientific Computing
+numpy
+pandas
+scipy
+
+# Visualization
+matplotlib
+seaborn
+
+# Network/Graph Tools
+networkx
+
+# Utilities
+tqdm
+scikit-learn
+
+# Development
+pytest
+jupyter
